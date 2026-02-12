@@ -1,0 +1,18 @@
+{
+  "name": "medical-charges-dashboard",
+  "version": "1.0.0",
+  "description": "Interactive dashboard for medical insurance charges",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["dashboard", "d3", "animejs", "vite"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "animejs": "^3.2.1",
+    "d3": "^7.8.5",
+    "vite": "^4.4.5"
+  }
+}

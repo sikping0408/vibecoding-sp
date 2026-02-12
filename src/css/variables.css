@@ -1,0 +1,34 @@
+:root {
+  /* Color Palette - Deep Blue/Purple Theme */
+  --bg-dark: #0f172a;
+  --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  
+  /* Glassmorphism Card Style */
+  --card-bg: rgba(30, 41, 59, 0.7);
+  --card-border: 1px solid rgba(255, 255, 255, 0.1);
+  --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --card-blur: 12px;
+
+  /* Typography */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --font-family: 'Inter', sans-serif;
+
+  /* Charts Colors */
+  --color-accent-1: #38bdf8; /* Sky Blue */
+  --color-accent-2: #818cf8; /* Indigo */
+  --color-accent-3: #c084fc; /* Violet */
+  --color-accent-4: #f472b6; /* Pink */
+  
+  --chart-bar-color: var(--color-accent-1);
+  --chart-line-color: var(--color-accent-2);
+  
+  /* Layout */
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --border-radius: 1rem;
+  
+  /* Utilities */
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
